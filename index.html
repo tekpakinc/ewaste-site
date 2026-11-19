@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NC Electronic Recycling | Official Recycling Program</title>
+  <title>NC Electronic Recycling | Electronics Drop-Off &amp; Pickup</title>
   <meta name="description" content="NC Electronic Recycling — secure and environmentally responsible electronics disposal for residents, businesses, and local agencies." />
   <meta name="theme-color" content="#0b1f44" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
@@ -22,9 +22,6 @@
     :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     .container{max-width:var(--maxw);margin:auto;padding:0 22px}
 
-    .usa-banner{position:relative;background:#edf2f8;border-bottom:1px solid #d4dfed;color:#314767;font-size:.9rem}
-    .usa-banner .container{padding-top:8px;padding-bottom:8px;text-align:center;font-weight:650}
-    .banner-close{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#314767;font-size:1.35rem;cursor:pointer}
 
     .site-header{position:sticky;top:0;z-index:50;color:#fff;background:linear-gradient(180deg,#17366f 0%,#102a58 56%,#0b1f44 100%);border-bottom:4px solid var(--gold);box-shadow:0 5px 18px rgba(4,18,44,.28)}
     .site-header::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#d6aa00,#fff078,#d6aa00)}
@@ -40,22 +37,19 @@
     .menu-btn{display:none;border:1px solid rgba(255,255,255,.45);background:linear-gradient(#244b88,#16386f);color:#fff;border-radius:7px;padding:9px 13px;font-weight:750;box-shadow:inset 0 1px rgba(255,255,255,.25)}
 
     .hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(115deg,#0b1f44 0%,#173b79 58%,#1e4c91 100%);padding:66px 0 54px;border-bottom:1px solid #d5deeb}
-    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 0 62%,rgba(255,255,255,.05) 62% 63%,transparent 63% 100%);background-size:34px 100%;pointer-events:none}
     .hero .lead{position:relative;z-index:1;max-width:790px}
-    .program-label{display:inline-flex;align-items:center;gap:9px;margin-bottom:15px;padding:7px 11px;border:1px solid rgba(255,255,255,.3);border-radius:6px;background:rgba(7,24,56,.42);font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
-    .program-label::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(255,214,10,.16)}
     .hero h1{font-family:Georgia,"Times New Roman",serif;margin:0 0 14px;font-size:clamp(2.15rem,5vw,3.85rem);line-height:1.08;letter-spacing:-.02em}
     .hero p{max-width:760px;margin:0;color:#e4ebf6;font-size:1.08rem}
     .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
 
     .btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:45px;padding:11px 17px;border-radius:8px;text-decoration:none;font-weight:800;border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
-    .btn::before{content:"";position:absolute;z-index:-1;left:5px;right:5px;top:3px;height:45%;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(255,255,255,.06));opacity:.78}
-    .btn:hover{transform:translateY(-2px);filter:saturate(1.05)}
-    .btn:active{transform:translateY(0)}
-    .btn-primary{color:#152445;border-color:#cda700;background:linear-gradient(180deg,#ffed72 0%,#ffd60a 48%,#e3b700 100%);box-shadow:inset 0 1px #fff6b8,inset 0 -2px rgba(120,86,0,.2),0 4px 0 #a98200,0 9px 18px rgba(11,31,68,.2)}
-    .btn-primary:hover{box-shadow:inset 0 1px #fff9c9,inset 0 -2px rgba(120,86,0,.18),0 5px 0 #9b7900,0 13px 24px rgba(11,31,68,.24)}
-    .btn-secondary{color:#12315e;border-color:#9eb4d1;background:linear-gradient(180deg,#fff 0%,#eef3f9 56%,#dfe8f3 100%);box-shadow:inset 0 1px #fff,0 3px 0 #aab9cb,0 8px 16px rgba(11,31,68,.13)}
-    .btn-secondary::before{opacity:.55}
+    .btn-primary{color:var(--navy);background:var(--gold)}
+    .btn-primary:hover{background:var(--gold-pale)}
+    .btn-secondary{color:var(--navy);background:#fff;border-color:#a9b9cf}
+    .btn-secondary:hover{background:#eef3f9}
+    .certificate-link{display:inline-block;margin-top:14px;color:#fff}
+    .section{scroll-margin-top:110px}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
     .section{padding:48px 0}.section:nth-of-type(even){background:#eef2f7;border-top:1px solid #e0e7f0;border-bottom:1px solid #e0e7f0}
     .section h2{font-family:Georgia,"Times New Roman",serif;color:var(--navy);font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 22px;padding-bottom:10px;border-bottom:2px solid #d4deeb;position:relative}
@@ -69,26 +63,21 @@
     details{padding:14px 17px}details+details{margin-top:10px}summary{cursor:pointer;font-weight:750;color:var(--navy)}
 
     footer{margin-top:20px;padding:40px 0 18px;color:#c7d5eb;background:linear-gradient(180deg,#102a58,#081a39);border-top:4px solid var(--gold)}
-    footer a{color:#e7efff}.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;text-align:left}.foot-grid h5{font-family:Georgia,"Times New Roman",serif;color:#fff;font-size:1rem;margin:.1rem 0 .65rem}.foot-grid ul{padding-left:18px}.muted{color:#b9c9df}.disclaimer{max-width:650px;color:#9fb2cf;font-size:.8rem}.footer-logos{display:flex;justify-content:center;align-items:center;gap:30px;margin:24px auto;flex-wrap:wrap}.footer-logo{height:30px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.88}.sub{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:.88rem}
+    footer a{color:#e7efff}.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;text-align:left}.foot-grid h5{font-family:Georgia,"Times New Roman",serif;color:#fff;font-size:1rem;margin:.1rem 0 .65rem}.foot-grid ul{padding-left:18px}.muted{color:#b9c9df}.disclaimer{max-width:650px;color:#9fb2cf;font-size:.8rem}.footer-logos{display:flex;justify-content:center;align-items:center;gap:30px;margin:24px auto;flex-wrap:wrap}.footer-logo{height:30px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.88}.sub{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:.88rem}
 
     @media(max-width:980px){.primary-nav{display:none;position:absolute;top:95px;left:16px;right:16px;flex-direction:column;align-items:stretch;padding:12px;background:#0d2854;border:1px solid rgba(255,255,255,.2);box-shadow:var(--shadow-lg)}.primary-nav.open{display:flex}.primary-nav a{padding:12px}.menu-btn{display:inline-block}.cards,.steps,.accept-grid,.foot-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){.header-bar{min-height:78px}.brand img{height:56px}.brand-title strong{font-size:1.05rem}.brand-title span{font-size:.68rem}.primary-nav{top:81px}.hero{padding:48px 0 38px}.cards,.steps,.accept-grid,.foot-grid{grid-template-columns:1fr}.sub{flex-direction:column;align-items:flex-start}.usa-banner .container{padding-right:42px;text-align:left}}
+    @media(max-width:620px){.header-bar{min-height:78px}.brand img{height:56px}.brand-title strong{font-size:1.05rem}.brand-title span{font-size:.68rem}.primary-nav{top:81px}.hero{padding:48px 0 38px}.cards,.steps,.accept-grid,.foot-grid{grid-template-columns:1fr}.sub{flex-direction:column;align-items:flex-start}}
   </style>
 </head>
 <body>
-  <div class="usa-banner" id="updateBanner">
-    <div class="container">PROGRAM UPDATE: For immediate assistance, contact <strong>336-355-1178</strong>.</div>
-    <button class="banner-close" onclick="closeBanner()" aria-label="Close update banner">&times;</button>
-  </div>
-
   <header class="site-header">
     <div class="container header-bar">
       <a class="brand" href="/" aria-label="NC Electronic Recycling home">
         <img src="A_logo_for_NC_Electronic_Recycling.png" alt="NC Electronic Recycling logo" />
-        <span class="brand-title"><strong>NC Electronic Recycling</strong><span>Public Recycling Program</span></span>
+        <span class="brand-title"><strong>NC Electronic Recycling</strong><span>Operated by TEK-PAK Inc.</span></span>
       </a>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
-        <a href="#services" aria-current="page">Services</a><a href="#how">How It Works</a><a href="#accepted">Accepted Items</a><a href="#locations">Locations</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        <a href="#services">Services</a><a href="#how">How It Works</a><a href="#accepted">Accepted Items</a><a href="#locations">Locations</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
       </nav>
       <button class="menu-btn" type="button" onclick="toggleMenu()" aria-controls="primaryNav" aria-expanded="false">Menu</button>
     </div>
@@ -96,23 +85,23 @@
 
   <section class="hero">
     <div class="container"><div class="lead">
-      <span class="program-label">Secure &amp; Responsible Electronics Recovery</span>
       <h1>Electronic recycling for North Carolina.</h1>
       <p>Convenient electronics drop-off and scheduled pickup services for residents, businesses, and local agencies—with secure data handling and documented processing.</p>
-      <div class="cta-row"><a class="btn btn-primary" href="/pickup">Request Pickup</a><a class="btn btn-secondary" href="#locations">Find a Drop-Off</a><a class="btn btn-secondary" href="/certificate">Get Certificate</a></div>
+      <div class="cta-row"><a class="btn btn-primary" href="/pickup/">Request Pickup</a><a class="btn btn-secondary" href="#locations">Ask About Drop-Off</a></div>
+      <a class="certificate-link" href="/certificate/">Request a certificate for past service</a>
     </div></div>
   </section>
 
   <main id="main">
     <section class="section" id="services"><div class="container"><h2>Program Services</h2><div class="cards">
-      <article class="card"><h3>Residential Drop-Off</h3><p>Bring eligible electronics to a participating site for screening and responsible processing.</p><a class="btn btn-secondary" href="#locations">Find Locations</a></article>
-      <article class="card"><h3>Scheduled Pickup</h3><p>Curbside or on-premises pickup for households, businesses, and agencies. Certificates are available.</p><a class="btn btn-primary" href="/pickup">Request Pickup</a></article>
-      <article class="card"><h3>Certified Data Destruction</h3><p>Secure erasure for drives, phones, and servers. Physical destruction is available upon request.</p><a class="btn btn-secondary" href="/data-destruction">View Procedures</a></article>
+      <article class="card"><h3>Residential Drop-Off</h3><p>Contact us to confirm where to bring eligible electronics.</p><a class="btn btn-secondary" href="#locations">Ask About Drop-Off</a></article>
+      <article class="card"><h3>Scheduled Pickup</h3><p>Curbside or on-premises pickup for households, businesses, and agencies. Certificates are available.</p><a class="btn btn-primary" href="/pickup/">Request Pickup</a></article>
+      <article class="card"><h3>Certified Data Destruction</h3><p>Secure erasure for drives, phones, and servers. Physical destruction is available upon request.</p><a class="btn btn-secondary" href="#faq">Read About Data Handling</a></article>
     </div></div></section>
 
     <section class="section" id="how"><div class="container"><h2>How It Works</h2><div class="steps">
-      <div class="step"><div class="num">1</div><h4>Check Eligibility</h4><p>Review the accepted items list and any applicable preparation requirements.</p></div>
-      <div class="step"><div class="num">2</div><h4>Drop Off or Schedule</h4><p>Select a participating location or submit a pickup request.</p></div>
+      <div class="step"><div class="num">1</div><h4>Check Eligibility</h4><p>Review the <a href="#accepted">accepted items list</a> and confirm any preparation requirements.</p></div>
+      <div class="step"><div class="num">2</div><h4>Drop Off or Schedule</h4><p><a href="#locations">Confirm a drop-off location</a> or <a href="/pickup/">request a pickup</a>.</p></div>
       <div class="step"><div class="num">3</div><h4>Documented Processing</h4><p>Equipment and storage media are handled according to established procedures.</p></div>
     </div></div></section>
 
@@ -120,35 +109,33 @@
       <div class="chip">Laptops &amp; Desktops</div><div class="chip">Monitors</div><div class="chip">Phones &amp; Tablets</div><div class="chip">Printers</div><div class="chip">Servers &amp; Networking</div><div class="chip">Cables</div><div class="chip">Game Consoles</div><div class="chip">Small Electronics</div>
     </div></div></section>
 
-    <section class="section" id="locations"><div class="container"><h2>Drop-Off Locations</h2><div class="cards">
-      <article class="card"><h3>Find a Site Near You</h3><p>Use the location resources to identify the nearest participating site.</p><a class="btn btn-primary" href="#contact">Request Location Assistance</a></article>
+    <section class="section" id="locations"><div class="container"><h2>Drop-Off Information</h2><div class="cards">
+      <article class="card"><h3>Confirm a Drop-Off Before You Go</h3><p>Call to confirm the address, hours, accepted items, and whether you need an appointment.</p><a class="btn btn-primary" href="tel:+13363551178">Call 336-355-1178</a></article>
       <article class="card"><h3>Program Service Areas</h3><ul><li>Burlington</li><li>Whitsett</li><li>Graham</li><li>Reidsville</li><li>Snow Camp</li></ul></article>
     </div></div></section>
 
     <section class="section" id="faq"><div class="container"><h2>Frequently Asked Questions</h2>
-      <details><summary>How is data handled?</summary><p>Storage media is processed using standards-based sanitization procedures. Additional destruction services may be requested.</p></details>
-      <details><summary>Are there fees?</summary><p>Many drop-offs are accepted without charge. Certain equipment, quantities, or pickup services may have associated fees.</p></details>
+      <details open><summary>How is data handled?</summary><p>Storage media is processed using standards-based sanitization procedures. Physical destruction is available on request. Ask about data destruction when you <a href="/pickup/">request a pickup</a>.</p></details>
+      <details><summary>Are there fees?</summary><p>Many drop-offs are accepted without charge. Some equipment, quantities, and pickup services may have fees. Call before bringing TVs, loose batteries, damaged devices, or large loads to confirm acceptance and any fees.</p></details>
     </div></section>
 
     <section class="section" id="contact"><div class="container"><h2>Contact &amp; Resources</h2><div class="cards">
-      <div class="card"><h3>General Assistance</h3><p>Email <a href="mailto:info@tekpakinc.net">info@tekpakinc.net</a><br />Phone: 336-355-1178</p></div>
-      <div class="card"><h3>Media &amp; Agencies</h3><p>Program resources for organizations, public offices, and community partners.</p><a class="btn btn-secondary" href="/agencies">Agency Portal</a></div>
-      <div class="card"><h3>Accessibility</h3><p>Review the website accessibility statement and available assistance options.</p><a class="btn btn-secondary" href="/accessibility">Accessibility Statement</a></div>
+      <div class="card"><h3>General Assistance</h3><p>Email <a href="mailto:info@tekpakinc.net">info@tekpakinc.net</a><br />Phone <a href="tel:+13363551178">336-355-1178</a></p></div>
+      <div class="card"><h3>Media &amp; Agencies</h3><p>Program resources for organizations, public offices, and community partners.</p><a class="btn btn-secondary" href="mailto:info@tekpakinc.net?subject=Agency%20or%20media%20inquiry">Email the Program</a></div>
+      <div class="card"><h3>Accessibility</h3><p>Contact us for help using this website or accessing recycling services.</p><a class="btn btn-secondary" href="tel:+13363551178">Call for Assistance</a></div>
     </div></div></section>
   </main>
 
   <footer><div class="container foot-grid">
     <div><h5>NC Electronic Recycling</h5><p class="muted">A public recycling initiative supporting secure, responsible electronics recovery across North Carolina.</p><p class="disclaimer"><strong>Disclaimer:</strong> NC Electronic Recycling is an independent program and is not directly affiliated with the North Carolina state government.</p></div>
-    <div><h5>Programs</h5><ul><li><a href="/residential">Residential</a></li><li><a href="/business">Business</a></li></ul></div>
-    <div><h5>Resources</h5><ul><li><a href="/accepted-items">Accepted Items</a></li><li><a href="/#locations">Locations</a></li></ul></div>
-    <div><h5>Policies</h5><ul><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
+    <div><h5>Programs</h5><ul><li><a href="#locations">Residential</a></li><li><a href="#services">Business Services</a></li></ul></div>
+    <div><h5>Resources</h5><ul><li><a href="#accepted">Accepted Items</a></li><li><a href="/#locations">Locations</a></li></ul></div>
   </div>
   <div class="container footer-logos"><img src="tekpak-logo.png" alt="TEK-PAK Inc. logo" class="footer-logo" /><img src="R2v3_Certifications-162.png" alt="R2v3 compliance logo" class="footer-logo" /><img src="Registered-removebg-preview.png" alt="NC DEQ registration logo" class="footer-logo" /></div>
   <div class="container sub"><span>© 2026 NC Electronic Recycling, an initiative of TEK-PAK Inc.</span><span>Secure. Responsible. Documented.</span></div></footer>
 
   <script>
     function toggleMenu(){const nav=document.getElementById('primaryNav');const btn=document.querySelector('.menu-btn');const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));}
-    function closeBanner(){document.getElementById('updateBanner').style.display='none';}
     document.querySelectorAll('#primaryNav a').forEach(link=>link.addEventListener('click',()=>{document.getElementById('primaryNav').classList.remove('open');document.querySelector('.menu-btn').setAttribute('aria-expanded','false');}));
   </script>
 </body>
