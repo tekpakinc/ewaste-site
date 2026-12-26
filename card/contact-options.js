@@ -41,7 +41,7 @@
     </section>
     <p class="contact-privacy">Downloading a file does not add the contact yet. You finish the import in your chosen account; this card never accesses your contacts or sign-in details.</p>`;
   const outlook = dialog.querySelector('[data-outlook-download]');
-  outlook.href = new URL('contact-outlook.csv', vcard).href;
+  outlook.href = trigger.dataset.csv || new URL('contact-outlook.csv', vcard).href;
   outlook.download = filename.replace(/\.vcf$/i, '') + '-Outlook.csv';
   for (const link of dialog.querySelectorAll('[data-vcard-download]')) {
     link.href = vcard.href;
