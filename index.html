@@ -6,52 +6,8 @@
   <title>NC Electronic Recycling | Electronics Drop-Off &amp; Pickup</title>
   <meta name="description" content="NC Electronic Recycling — secure and environmentally responsible electronics disposal for residents, businesses, and local agencies." />
   <meta name="theme-color" content="#0b1f44" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
-  <style>
-    *,*::before,*::after{box-sizing:border-box}
-    :root{
-      --navy:#0b1f44;--navy-2:#132f63;--blue:#205493;--blue-2:#2d66aa;
-      --gold:#ffd60a;--gold-2:#e5b900;--gold-pale:#fff4ad;
-      --paper:#f5f7fa;--card:#fff;--ink:#162744;--muted:#5c6d89;
-      --border:#d9e2ef;--shadow:0 8px 24px rgba(11,31,68,.09);
-      --shadow-lg:0 18px 42px rgba(11,31,68,.14);--radius:12px;--maxw:1200px;
-    }
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:var(--ink);background:var(--paper)}
-    img{max-width:100%;display:block}a{color:#1259a7}a:hover{text-decoration:none}
-    :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-    .container{max-width:var(--maxw);margin:auto;padding:0 22px}
-
-
-    .site-header{position:sticky;top:0;z-index:50;color:#fff;background:linear-gradient(180deg,#17366f 0%,#102a58 56%,#0b1f44 100%);border-bottom:4px solid var(--gold);box-shadow:0 5px 18px rgba(4,18,44,.28)}
-    .site-header::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#d6aa00,#fff078,#d6aa00)}
-    .header-bar{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-    .brand{display:flex;align-items:center;gap:15px;color:#fff;text-decoration:none;min-width:0}
-    .brand img{height:70px;width:auto;filter:drop-shadow(0 4px 7px rgba(0,0,0,.2))}
-    .brand-title{display:flex;flex-direction:column;line-height:1.2}
-    .brand-title strong{font-family:Georgia,"Times New Roman",serif;font-size:1.32rem;letter-spacing:.01em}
-    .brand-title span{margin-top:5px;color:#dce7f7;font-size:.82rem;text-transform:uppercase;letter-spacing:.11em;font-weight:700}
-    .primary-nav{display:flex;align-items:center;gap:3px}
-    .primary-nav a{color:#edf4ff;text-decoration:none;padding:11px 12px;border-radius:7px;font-size:.92rem;font-weight:700;border:1px solid transparent}
-    .primary-nav a:hover,.primary-nav a[aria-current="page"]{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.15)}
-    .menu-btn{display:none;border:1px solid rgba(255,255,255,.45);background:linear-gradient(#244b88,#16386f);color:#fff;border-radius:7px;padding:9px 13px;font-weight:750;box-shadow:inset 0 1px rgba(255,255,255,.25)}
-
-    .hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(115deg,#0b1f44 0%,#173b79 58%,#1e4c91 100%);padding:66px 0 54px;border-bottom:1px solid #d5deeb}
-    .hero .lead{position:relative;z-index:1;max-width:790px}
-    .hero h1{font-family:Georgia,"Times New Roman",serif;margin:0 0 14px;font-size:clamp(2.15rem,5vw,3.85rem);line-height:1.08;letter-spacing:-.02em}
-    .hero p{max-width:760px;margin:0;color:#e4ebf6;font-size:1.08rem}
-    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
-
-    .btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:45px;padding:11px 17px;border-radius:8px;text-decoration:none;font-weight:800;border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
-    .btn-primary{color:var(--navy);background:var(--gold)}
-    .btn-primary:hover{background:var(--gold-pale)}
-    .btn-secondary{color:var(--navy);background:#fff;border-color:#a9b9cf}
-    .btn-secondary:hover{background:#eef3f9}
-    .certificate-link{display:inline-block;margin-top:14px;color:#fff}
-    .section{scroll-margin-top:110px}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-    .section{padding:48px 0}.section:nth-of-type(even){background:#eef2f7;border-top:1px solid #e0e7f0;border-bottom:1px solid #e0e7f0}
+  <link rel="icon" href="/mark.svg">
+  <style>.section{padding:48px 0}.section:nth-of-type(even){background:#eef2f7;border-top:1px solid #e0e7f0;border-bottom:1px solid #e0e7f0}
     .section h2{font-family:Georgia,"Times New Roman",serif;color:var(--navy);font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 22px;padding-bottom:10px;border-bottom:2px solid #d4deeb;position:relative}
     .section h2::after{content:"";position:absolute;left:0;bottom:-2px;width:72px;height:3px;background:var(--gold)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -67,39 +23,100 @@
 
     @media(max-width:980px){.primary-nav{display:none;position:absolute;top:95px;left:16px;right:16px;flex-direction:column;align-items:stretch;padding:12px;background:#0d2854;border:1px solid rgba(255,255,255,.2);box-shadow:var(--shadow-lg)}.primary-nav.open{display:flex}.primary-nav a{padding:12px}.menu-btn{display:inline-block}.cards,.steps,.accept-grid,.foot-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:620px){.header-bar{min-height:78px}.brand img{height:56px}.brand-title strong{font-size:1.05rem}.brand-title span{font-size:.68rem}.primary-nav{top:81px}.hero{padding:48px 0 38px}.cards,.steps,.accept-grid,.foot-grid{grid-template-columns:1fr}.sub{flex-direction:column;align-items:flex-start}}
-  </style>
-</head>
+  </style><link rel="stylesheet" href="/coast.css"></head>
 <body>
-  <header class="site-header">
-    <div class="container header-bar">
-      <a class="brand" href="/" aria-label="NC Electronic Recycling home">
-        <img src="A_logo_for_NC_Electronic_Recycling.png" alt="NC Electronic Recycling logo" />
-        <span class="brand-title"><strong>NC Electronic Recycling</strong><span>Operated by TEK-PAK Inc.</span></span>
-      </a>
-      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
-        <a href="#services">Services</a><a href="#how">How It Works</a><a href="#accepted">Accepted Items</a><a href="#locations">Locations</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-      </nav>
-      <button class="menu-btn" type="button" onclick="toggleMenu()" aria-controls="primaryNav" aria-expanded="false">Menu</button>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="container"><div class="lead">
-      <h1>Electronic recycling for North Carolina.</h1>
-      <p>Convenient electronics drop-off and scheduled pickup services for residents, businesses, and local agencies—with secure data handling and documented processing.</p>
-      <div class="cta-row"><a class="btn btn-primary" href="/pickup/">Request Pickup</a><a class="btn btn-secondary" href="#locations">Ask About Drop-Off</a></div>
-      <a class="certificate-link" href="/certificate/">Request a certificate for past service</a>
-    </div></div>
-  </section>
-
-  <main id="main">
-    <section class="section" id="services"><div class="container"><h2>Program Services</h2><div class="cards">
-      <article class="card"><h3>Residential Drop-Off</h3><p>Contact us to confirm where to bring eligible electronics.</p><a class="btn btn-secondary" href="#locations">Ask About Drop-Off</a></article>
-      <article class="card"><h3>Scheduled Pickup</h3><p>Curbside or on-premises pickup for households, businesses, and agencies. Certificates are available.</p><a class="btn btn-primary" href="/pickup/">Request Pickup</a></article>
-      <article class="card"><h3>Certified Data Destruction</h3><p>Secure erasure for drives, phones, and servers. Physical destruction is available upon request.</p><a class="btn btn-secondary" href="#faq">Read About Data Handling</a></article>
-    </div></div></section>
-
-    <section class="section" id="how"><div class="container"><h2>How It Works</h2><div class="steps">
+<header id="home">
+<div class="container mast">
+<a class="brand" href="/"><img src="/mark.svg" alt=""><div>NC Electronic<b>Recycling</b><small>A TEK-PAK Inc. Service</small></div></a>
+<div class="slogan">Recycle <i></i> Refurbish <i></i> Donate <i></i> Protect Data</div>
+<div class="contact"><a href="tel:+13363551178"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+</svg>336-355-1178</a><a href="mailto:info@tekpakinc.net"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+</svg>info@tekpakinc.net</a></div>
+<button class="menu-btn" aria-controls="primaryNav" aria-expanded="false" onclick="toggleMenu()">Menu</button>
+</div>
+<nav id="primaryNav" class="container primary-nav">
+<a href="#home"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg>Home</a><a href="#accepted">What We Recycle</a><a href="#data">Data Destruction</a><a href="#locations">Pickup & Drop-Off</a><a href="#contact">Community</a><a href="#faq">FAQ</a>
+<a class="btn btn-primary" href="/pickup/"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" />
+</svg>Schedule a Pickup</a>
+</nav></header>
+<section class="hero"><div class="container">
+<h1>Responsible<br>Electronics Recycling<br>for <span>North Carolina</span></h1>
+<p>Keep electronics out of landfills, protect your data,<br>and give devices a second life in our communities.</p>
+<div class="checks"><span>Responsible Recycling</span><span>Secure Data Destruction</span><span>Local Pickup & Drop-Off</span></div>
+<div class="actions"><a class="btn btn-primary" href="#accepted"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+  <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12" />
+  <path d="m14 16-3 3 3 3" />
+  <path d="M8.293 13.596 7.196 9.5 3.1 10.598" />
+  <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" />
+  <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />
+</svg>Recycle Your Electronics</a>
+<a class="btn" href="/pickup/"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <rect width="18" height="18" x="3" y="4" rx="2" />
+  <path d="M3 10h18" />
+  <path d="M8 14h.01" />
+  <path d="M12 14h.01" />
+  <path d="M16 14h.01" />
+  <path d="M8 18h.01" />
+  <path d="M12 18h.01" />
+  <path d="M16 18h.01" />
+</svg>Schedule a Pickup</a>
+<a class="btn" href="mailto:info@tekpakinc.net?subject=Device%20donation"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+</svg>Donate a Device</a></div>
+</div></section>
+<main id="main">
+<section id="services" aria-label="Services">
+<div class="container tiles"><a href="#accepted"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+  <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12" />
+  <path d="m14 16-3 3 3 3" />
+  <path d="M8.293 13.596 7.196 9.5 3.1 10.598" />
+  <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" />
+  <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />
+</svg><h2>What We Recycle</h2>Computers, mobile devices, monitors, servers and more.<b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></b></a>
+<a href="#data"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><h2>Data Destruction</h2>Secure data erasure and physical drive destruction on request.<b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></b></a>
+<a href="/pickup/"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" />
+</svg><h2>Pickup Services</h2>Request a pickup for your home, business or agency.<b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></b></a>
+<a href="mailto:info@tekpakinc.net?subject=Device%20donation"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+</svg><h2>Donate & Reuse</h2>Ask whether your working device can be reused.<b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></b></a>
+<a href="#contact"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+</svg><h2>Community & Education</h2>Find recycling resources for your organization.<b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></b></a></div>
+<div class="container highlights">
+<a href="#locations"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><div><h2>Our Service Area</h2>Serving Burlington, Whitsett, Graham, Reidsville and Snow Camp. Call to confirm availability in your area.</div></a>
+<a href="/certificate/"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="m3 15 2 2 4-4" />
+</svg><div><h2>Need a Certificate?</h2>Request a recycling or data destruction certificate for a past service. <strong>Request documentation →</strong></div></a>
+</div></section>
+<section class="section" id="data"><div class="container"><h2>Secure Data Destruction</h2><p>We securely erase data on drives, phones and servers. To request physical destruction, include a note with your pickup request or call before drop-off.</p><a class="btn btn-primary" href="/certificate/">Request a Certificate</a></div></section>
+<section class="section" id="how"><div class="container"><h2>How It Works</h2><div class="steps">
       <div class="step"><div class="num">1</div><h4>Check Eligibility</h4><p>Review the <a href="#accepted">accepted items list</a> and confirm any preparation requirements.</p></div>
       <div class="step"><div class="num">2</div><h4>Drop Off or Schedule</h4><p><a href="#locations">Confirm a drop-off location</a> or <a href="/pickup/">request a pickup</a>.</p></div>
       <div class="step"><div class="num">3</div><h4>Documented Processing</h4><p>Equipment and storage media are handled according to established procedures.</p></div>
@@ -109,9 +126,9 @@
       <div class="chip">Laptops &amp; Desktops</div><div class="chip">Monitors</div><div class="chip">Phones &amp; Tablets</div><div class="chip">Printers</div><div class="chip">Servers &amp; Networking</div><div class="chip">Cables</div><div class="chip">Game Consoles</div><div class="chip">Small Electronics</div>
     </div></div></section>
 
-    <section class="section" id="locations"><div class="container"><h2>Drop-Off Information</h2><div class="cards">
+    <section class="section" id="locations"><div class="container"><h2>Pickup &amp; Drop-Off</h2><div class="cards">
       <article class="card"><h3>Confirm a Drop-Off Before You Go</h3><p>Call to confirm the address, hours, accepted items, and whether you need an appointment.</p><a class="btn btn-primary" href="tel:+13363551178">Call 336-355-1178</a></article>
-      <article class="card"><h3>Program Service Areas</h3><ul><li>Burlington</li><li>Whitsett</li><li>Graham</li><li>Reidsville</li><li>Snow Camp</li></ul></article>
+      <article class="card"><h3>Schedule a Pickup</h3><p>Request curbside or on-site collection for your home or organization.</p><a class="btn btn-primary" href="/pickup/">Request Pickup</a></article><article class="card"><h3>Program Service Areas</h3><ul><li>Burlington</li><li>Whitsett</li><li>Graham</li><li>Reidsville</li><li>Snow Camp</li></ul></article>
     </div></div></section>
 
     <section class="section" id="faq"><div class="container"><h2>Frequently Asked Questions</h2>
